@@ -5,7 +5,7 @@
 
 ## Login page
 
-![db-schema](https://github.com/RichyLee95/MyCamp/blob/main/images/mycamp_login.png)
+!(https://github.com/RichyLee95/MyCamp/blob/main/images/mycamp_login.png)
 ***
 
 
