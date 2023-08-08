@@ -24,6 +24,8 @@
 
 ## Campsite
 ![db-schema](https://github.com/RichyLee95/MyCamp/blob/main/images/mycamp_campsite.png)
+![db-schema](https://github.com/RichyLee95/MyCamp/blob/main/images/mycamp_index2.png)
+![db-schema](https://github.com/RichyLee95/MyCamp/blob/main/images/mycamp_index3.png)
 ***
 
 
