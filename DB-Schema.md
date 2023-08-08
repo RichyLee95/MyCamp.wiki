@@ -1,0 +1,1 @@
+![db-schema](https://github.com/RichyLee95/MyCamp/blob/main/images/mycampschema.png)
